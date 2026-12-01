@@ -41,6 +41,12 @@
 			<scope>test</scope>
 		</dependency>
 
+		<dependency>
+			<groupId>com.example</groupId>
+			<artifactId>nonexistent-library</artifactId>
+			<version>1.0.0</version>
+		</dependency>
+
 		<!-- ✅ ИСПРАВЛЕНО: testcontainers-junit-jupiter (было junit-jupiter) -->
 		<dependency>
 			<groupId>org.testcontainers</groupId>
