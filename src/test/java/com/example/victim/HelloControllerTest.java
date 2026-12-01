@@ -16,6 +16,6 @@ class HelloControllerTest {
     @Test
     void helloReturnsCorrectString() {
         String result = controller.hello();
-        assertThat(result).isEqualTo("Hello, CI!");
+        assertThat(result).isEqualTo("Hello, world!");
     }
 }
